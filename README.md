@@ -11,7 +11,7 @@ La partida se juega por RONDAS. En cada ronda se reparten 3 cartas a cada jugado
 
 Durante la ronda se pueden hacer cantos:
 
-Envido (envido, real envido, falta envido): gana el que tiene más tantos. Los tantos son la suma de dos cartas del mismo palo más 20; las figuras valen 0.
+Envido (envido, real envido, falta envido): gana el que tiene más tantos. Los tantos son la suma de dos cartas del mismo palo más 20; las negras (10,11,12) valen 0.
 Truco (truco, retruco, vale cuatro): sube lo que vale la ronda a 2, 3 o 4 puntos. Si no se quiere, el que cantó se lleva los puntos y la ronda termina. Solo puede subir el equipo que tiene "el quiero".
 Flor (solo si se juega con flor): se canta cuando las tres cartas son del mismo palo. Vale 3 puntos, y se puede responder con contraflor o contraflor al resto.
 Irse al mazo: el jugador abandona la ronda y el rival se lleva lo que vale la ronda en ese momento.
@@ -36,5 +36,5 @@ Con un envido o una flor sin responder no te podés ir al mazo: primero hay que 
 En el 2 contra 2, si las cartas más altas de una baza son de dos compañeros, la baza la gana su equipo (no es parda).
 No se juegan cartas tapadas: todas se tiran boca arriba.
 Nadie se pasa de los puntos para ganar: el equipo que llega queda justo en ese puntaje.
-Guardar la partida la termina para todos. Después se puede seguir desde "Cargar partida", con los mismos jugadores conectados.
+Guardar la partida, la termina para todos. Después se puede seguir desde "Cargar partida", con los mismos jugadores conectados.
 Si un jugador cierra su ventana en plena partida, la partida se guarda automáticamente y a los demás se les avisa que quedó suspendida.
