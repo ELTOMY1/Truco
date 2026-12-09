@@ -2,8 +2,8 @@
 
 Trabajo final de Programación Orientada a Objetos (11076), Universidad Nacional de Luján.
 
-- **Nombre:**
-- **Legajo:**
+- **Apellido y Nombre: Roldan Tomás**
+- **Legajo: 200924**
 
 ## Qué es
 
