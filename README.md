@@ -23,18 +23,31 @@ En el dos contra dos juegan juntos el 1° y el 3° de la lista del lobby contra 
 REGLAS IMPLEMENTADAS PARA SITUACIONES ESPECÍFICAS
 
 Los tantos y la flor los calcula el juego: anuncia quién ganó el envido y con cuánto (por ejemplo "Ana gana el envido con 27"). El que pierde no muestra los suyos. No se puede mentir en los tantos ni cantar flor sin tenerla, pero sí se puede cantar envido o truco con cartas malas.
+
 El envido y la flor se cobran en el momento, querido o no. Si con eso un equipo llega a los puntos para ganar, gana la partida ahí mismo.
+
 El envido se canta una sola vez por ronda (toda la cadena de subidas cuenta como un solo envido). Solo se puede cantar en la primera baza, en tu turno y antes de tirar tu primera carta. Con el truco ya querido no se puede cantar envido.
+
 "El envido está primero": si en la primera baza te cantan truco antes de tirar tu primera carta, podés responder cantando envido. Primero se juega el envido y después se responde el truco.
+
 Si se juega con flor y un jugador tiene flor, no puede cantar envido: tiene que cantar flor. Si se canta flor, se anula el envido. Si el equipo rival no tiene flor, el que la cantó se anota 3 puntos sin que haga falta responder.
+
 Si se juega sin flor y un jugador tiene tres cartas del mismo palo, canta los tantos de sus dos mejores cartas.
+
 Mientras hay un canto sin responder no se pueden tirar cartas ni cantar otra cosa (salvo el envido primero). Cuando se responde, el turno vuelve a quien estaba jugando.
 Irse al mazo:
 Si te vas antes de tirar tu primera carta y nadie cantó nada, el rival se lleva 2 puntos (1 por la ronda y 1 por el envido).
+
 Si te vas cuando te toca responder un truco, es lo mismo que decir "no quiero".
+
 Con un envido o una flor sin responder no te podés ir al mazo: primero hay que responderlo.
+
 En el 2 contra 2, si las cartas más altas de una baza son de dos compañeros, la baza la gana su equipo (no es parda).
+
 No se juegan cartas tapadas: todas se tiran boca arriba.
+
 Nadie se pasa de los puntos para ganar: el equipo que llega queda justo en ese puntaje.
+
 Guardar la partida, la termina para todos. Después se puede seguir desde "Cargar partida", con los mismos jugadores conectados.
+
 Si un jugador cierra su ventana en plena partida, la partida se guarda automáticamente y a los demás se les avisa que quedó suspendida.
