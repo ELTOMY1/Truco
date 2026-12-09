@@ -81,6 +81,4 @@ Desde una terminal: `./mvnw compile exec:java@servidor` para el servidor y `./mv
 
 ## Diagrama de clases :
 
-Preview unavailable
-
 <img width="5608" height="3210" alt="diagrama_clases_truco drawio" src="https://github.com/user-attachments/assets/b3aafaab-c085-4a53-a33a-e215a1a84d9e" />
