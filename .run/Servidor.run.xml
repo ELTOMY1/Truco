@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Servidor" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="ar.edu.unlu.poo.truco.app.AppServidor" />
+    <module name="juego-truco" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

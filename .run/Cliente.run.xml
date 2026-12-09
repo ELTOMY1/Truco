@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Cliente" type="Application" factoryName="Application" singleton="false">
+    <option name="MAIN_CLASS_NAME" value="ar.edu.unlu.poo.truco.app.Launcher" />
+    <module name="juego-truco" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
