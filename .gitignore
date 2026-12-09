@@ -1,0 +1,10 @@
+# Compilados de Maven
+target/
+
+# Datos que genera el servidor al jugar
+datos/
+
+# Configuración personal de IntelliJ
+.idea/workspace.xml
+.idea/shelf/
+*.iml
