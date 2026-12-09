@@ -1,5 +1,3 @@
-# README
-
 # Truco argentino en red
 
 Trabajo final de Programación Orientada a Objetos (11076), Universidad Nacional de Luján.
@@ -79,6 +77,6 @@ Desde una terminal: `./mvnw compile exec:java@servidor` para el servidor y `./mv
 | `grafica` | pasar a la interfaz gráfica |
 | `ayuda` | ver los comandos |
 
-## Diagrama de clases :
+## Diagrama de clases
 
 <img width="5608" height="3210" alt="diagrama_clases_truco drawio" src="https://github.com/user-attachments/assets/b3aafaab-c085-4a53-a33a-e215a1a84d9e" />
